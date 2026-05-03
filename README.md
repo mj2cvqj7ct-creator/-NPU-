@@ -1,0 +1,2 @@
+# -NPU-
+ARM64スナドラXのNPUを使用しリアルタイムでSpotify、アップルミュージック、youtubemusicをレコメンド機能をリアルタイムでディープラーニングしSABAJ A20D(ES)のXMOS USB DAC Driver Control PanelとWASAPI排他モードがNPUでレイテンシ、バッファ値で音切れなくNPUに繋いで、Bluetoothで失ったアルゴリズムを補完しロスレス並みに劇的に向上させ、モダンで洗練されたUIでWindowsのEXEを作成して下さい。
